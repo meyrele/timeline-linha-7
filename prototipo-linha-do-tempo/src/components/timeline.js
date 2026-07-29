@@ -1,45 +1,47 @@
 import * as d3 from "d3";
 
+const publicPath = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
+
 export const cycles = {
   "ciclo-1": {
     label: "Ciclo 1",
     title: "Emergência das iniciativas nas universidades",
     period: "1993-2002",
     color: "#C97C3E",
-    texture: "/assets/textures/Orange_ciclo1.png",
-    labelTexture: "/assets/textures/FundoTexto_Ciclo1.png"
+    texture: publicPath("/assets/textures/Orange_ciclo1.png"),
+    labelTexture: publicPath("/assets/textures/FundoTexto_Ciclo1.png")
   },
   "ciclo-2": {
     label: "Ciclo 2",
     title: "Institucionalização das políticas públicas",
     period: "2003-2010",
     color: "#BD3838",
-    texture: "/assets/textures/Red_ciclo2.png",
-    labelTexture: "/assets/textures/FundoTexto_Ciclo2.png"
+    texture: publicPath("/assets/textures/Red_ciclo2.png"),
+    labelTexture: publicPath("/assets/textures/FundoTexto_Ciclo2.png")
   },
   "ciclo-3": {
     label: "Ciclo 3",
     title: "Transversalidade e redes",
     period: "2011-2015",
     color: "#7CA9A0",
-    texture: "/assets/textures/Green_ciclo3.png",
-    labelTexture: "/assets/textures/FundoTexto_Ciclo3.png"
+    texture: publicPath("/assets/textures/Green_ciclo3.png"),
+    labelTexture: publicPath("/assets/textures/FundoTexto_Ciclo3.png")
   },
   "ciclo-4": {
     label: "Ciclo 4",
     title: "Desmonte das políticas públicas",
     period: "2016-2022",
     color: "#7E4E34",
-    texture: "/assets/textures/Brown_Ciclo4.png",
-    labelTexture: "/assets/textures/FundoTexto_Ciclo4.png"
+    texture: publicPath("/assets/textures/Brown_Ciclo4.png"),
+    labelTexture: publicPath("/assets/textures/FundoTexto_Ciclo4.png")
   },
   "ciclo-5": {
     label: "Ciclo 5",
     title: "Reconstrução e reinvenção",
     period: "2023-2025",
     color: "#A7B74C",
-    texture: "/assets/textures/Blue_Ciclo5.png",
-    labelTexture: "/assets/textures/FundoTexto_Ciclo5.png"
+    texture: publicPath("/assets/textures/Blue_Ciclo5.png"),
+    labelTexture: publicPath("/assets/textures/FundoTexto_Ciclo5.png")
   }
 };
 
@@ -47,32 +49,32 @@ export const eventTypes = {
   "Ação de movimento social": {
     label: "Movimento social",
     icon: "movement",
-    iconPath: "/assets/icons/icone_movimento_social.svg"
+    iconPath: publicPath("/assets/icons/icone_movimento_social.svg")
   },
   "Ação de universidade": {
     label: "Universidade",
     icon: "university",
-    iconPath: "/assets/icons/icone_universidades.svg"
+    iconPath: publicPath("/assets/icons/icone_universidades.svg")
   },
   "Ação de movimento social e universidade": {
     label: "Movimento social e Universidade",
     icon: "movement-university",
-    iconPath: "/assets/icons/icone_movimento_social_universidade.svg"
+    iconPath: publicPath("/assets/icons/icone_movimento_social_universidade.svg")
   },
   "Ação relativa à legislação": {
     label: "Legislação",
     icon: "law",
-    iconPath: "/assets/icons/icone_legislacao.svg"
+    iconPath: publicPath("/assets/icons/icone_legislacao.svg")
   },
   "Ação relativa a políticas públicas federais": {
     label: "Políticas públicas",
     icon: "policy",
-    iconPath: "/assets/icons/icone_politicas_publicas.svg"
+    iconPath: publicPath("/assets/icons/icone_politicas_publicas.svg")
   },
   Contexto: {
     label: "Contexto",
     icon: "context",
-    iconPath: "/assets/icons/veja_mais.svg"
+    iconPath: publicPath("/assets/icons/veja_mais.svg")
   }
 };
 
@@ -176,7 +178,7 @@ const CLUSTER_OFFSETS = [
   [0, 39]
 ];
 
-export async function loadTimelineData(url = "/data/timeline.json") {
+export async function loadTimelineData(url = publicPath("/data/timeline.json")) {
   const response = await fetch(url);
   if (!response.ok) {
     throw new Error(`Não foi possível carregar ${url}`);
