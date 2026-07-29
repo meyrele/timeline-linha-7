@@ -1,0 +1,12 @@
+node_modules/
+dist/
+/assets/
+
+*.log
+vite-*-output.log
+vite-*-error.log
+reference-pass-screenshot.png
+timeline-desktop-reference.svg
+
+.DS_Store
+Thumbs.db

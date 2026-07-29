@@ -1,0 +1,3252 @@
+[
+  {
+    "id": "evento-001",
+    "date_label": "Década de 1990",
+    "date_sort": "1990-01-01",
+    "year": 1990,
+    "date_precision": "decade",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "MST",
+    "title": "Debates sobre cooperativismo popular com movimentos sociais",
+    "description": "Desde a sua criação em 1984, o Movimento dos Trabalhadores Rurais Sem Terra (MST) debate sobre novas relações de produção, diante da revolução tecnológica. Nos anos 1990, foram criadas as primeiras cooperativas agrícolas em assentamentos do movimento, em vários estados do país, por exemplo: Cooperativa de Produção Agropecuária Vitória (Copavi), Cooperativa de Produção Agropecuária Canudos (COOPAC), entre outras.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://mst.org.br/2022/09/13/o-cooperativismo-como-bandeira-na-luta-pela-reforma-agraria-popular/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-002",
+    "date_label": "1993",
+    "date_sort": "1993-01-01",
+    "year": 1993,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "ANTECEDENTES",
+    "title": "Criação do COEP",
+    "description": "No contexto da redemocratização do país, é formada uma articulação de entidades para enfrentar a fome, o desemprego e a pobreza, que cria o Comitê de Entidades no Combate à Fome e Pela Vida (COEP), do qual participaram diversas entidades da sociedade civil e do poder público. Nesse Comitê, tem origem a proposta de criação da primeira Incubadora Tecnológica de Cooperativas Populares (ITCP) e também o movimento posteriormente denominado de Economia Solidária no país.",
+    "source": [
+      {
+        "label": "3a. Avaliação do Proninc",
+        "url": null
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-003",
+    "date_label": "1993",
+    "date_sort": "1993-01-01",
+    "year": 1993,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Lei da Reforma Agrária",
+    "description": "Sancionada a Lei nº 8.629, de 25 de fevereiro de 1993, que dispõe sobre a regulamentação dos dispositivos constitucionais relativos à reforma agrária, previstos no Capítulo III, Título VII, da Constituição Federal.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1993/lei-8629-25-fevereiro-1993-363222-norma-pl.html"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-004",
+    "date_label": "1994",
+    "date_sort": "1994-01-01",
+    "year": 1994,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "ANTECEDENTES",
+    "title": "Criação da ANTEAG",
+    "description": "A Associação Nacional de Trabalhadores em Empresas de Autogestão (ANTEAG) foi criada no I Encontro Nacional de Trabalhadores em Empresa de Autogestão, para desenvolver e assessorar projetos de autogestão e de recuperação de empresas por trabalhadores/as, com diversas parcerias com as universidades ao longo de sua história.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://artgravata.com.br/profile/anteag"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "http://www.conpes.ufscar.br/wp-content/uploads/trabalhos/iiconpes/gt02/carvalho_mariana.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-005",
+    "date_label": "1994",
+    "date_sort": "1994-01-01",
+    "year": 1994,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "UNITRABALHO",
+    "title": "Criação da Unitrabalho",
+    "description": "Criação da Rede Interuniversitária de Pesquisas e Estudos sobre o Trabalho (Unitrabalho), por um grupo de reitores de universidades brasileiras, visando responder ao que chamaram de dívida da universidade para com os trabalhadores, realizando reuniões e projetos com sindicatos (Central Única de Trabalhadores - CUT e Força Sindical) e, posteriormente, com empreendimentos de economia solidária.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://base.socioeco.org/docs/_img_pdf_sobre-concepcao-de-incubadora-universitaria-de-empreendimentos.pdf"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://sapientia.pucsp.br/handle/handle/3875"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-006",
+    "date_label": "Maio de 1995",
+    "date_sort": "1995-05-01",
+    "year": 1995,
+    "date_precision": "month",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação da primeira incubadora: ITCP da COPPE/UFRJ",
+    "description": "Início de experiência-piloto de incubação de cooperativa em Manguinhos, dando origem à ITCP da Coordenação dos Programas de Pós-Graduação e Pesquisa de Engenharia da Universidade Federal do Rio de Janeiro (COPPE/UFRJ)",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.coppe.ufrj.br/pt-br/tecnologia-e-inovacao/incubadoras/incubadora-tecnologica-de-cooperativas-populares"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "http://sites.poli.usp.br/p/augusto.neiva/nesol/Publicacoes/V%20Encontro/Artigos/Diversidade/DI-01.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-007",
+    "date_label": "1996",
+    "date_sort": "1996-01-01",
+    "year": 1996,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "UNITRABALHO",
+    "title": "Criação do núcleo Unitrabalho na FURB",
+    "description": "Em 1996, foi criado o núcleo da Unitrabalho na Fundação Universidade Regional de Blumenau (FURB) e, em 1999, a ITCP/FURB.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.furb.br/pt/noticias/itcp-lanca-livro-digital-para-marcar-trajetoria"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://www.facebook.com/itcp.furb/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-008",
+    "date_label": "1997",
+    "date_sort": "1997-01-01",
+    "year": 1997,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação da ITCP da UFC",
+    "description": "Criação da ITCP da Universidade Federal do Ceará (UFC).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://revistas.unilasalle.edu.br/index.php/Dialogo/article/view/107/123"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-009",
+    "date_label": "1997",
+    "date_sort": "1997-01-01",
+    "year": 1997,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "ANTECEDENTES",
+    "title": "Criação do projeto Lumiar",
+    "description": "Projeto criado no governo FHC, em contexto de ascensão das lutas por terra de movimentos sociais do campo e pressões sobre o Estado pela implantação de infraestrutura nos assentamentos, programas de crédito mais compatíveis e serviços de assistência técnica diferenciados às famílias assentadas, que envolvem as universidades.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://mst.org.br/download/os-servicos-de-assessoria-tecnica-e-social-aos-assentamentos-de-reforma-agraria-uma-analise-qualitativa-das-acoes-do-projeto-lumiar-no-estado-do-rio-de-janeiro/"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://revista.fct.unesp.br/index.php/nera/article/view/1853"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-010",
+    "date_label": "1997",
+    "date_sort": "1997-01-01",
+    "year": 1997,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "Criação do Proninc",
+    "description": "Criação do Programa Nacional de Incubadoras de Cooperativas Populares (Proninc), em parceria com a Financiadora de Estudos e Projetos (Finep), a Fundação Banco do Brasil (FBB) e o COEP, para dar apoio à atuação das incubadoras com grupos populares, incluindo cooperativas de catadores, fábricas recuperadas pelos trabalhadores, assentamentos da reforma agrária, etc.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://www.finep.gov.br/apoio-e-financiamento-externa/historico-de-programa/proninc#:~:text=Em%201997%20foi%20criado%20o"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://coepbrasil.org.br/proninc/"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-011",
+    "date_label": "1998",
+    "date_sort": "1998-01-01",
+    "year": 1998,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação da ITCP da USP",
+    "description": "Criação da ITCP da Universidade de São Paulo (USP), antecedida pela formação de grupo de estudos, coordenado pelo professor Paul Singer, sobre experiências de autogestão na história e no mundo.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://prceu.usp.br/noticia/itcp-usp-20-anos/"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://prceu.usp.br/wp-content/uploads/2021/04/Publicacao_20_anos_ITCP.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-012",
+    "date_label": "1998",
+    "date_sort": "1998-01-01",
+    "year": 1998,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação da Rede de ITCPs",
+    "description": "Criação da Rede de ITCPs, inicialmente com 6 iniciativas em universidades pelo país, com coordenações temáticas e ações de formação conjuntas.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://svr-net15.unilasalle.edu.br/index.php/Dialogo/article/view/107/123"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://revistas.unilasalle.edu.br/index.php/Dialogo/article/view/107"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-013",
+    "date_label": "1998",
+    "date_sort": "1998-01-01",
+    "year": 1998,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Publicação do livro Uma utopia militante: repensando o socialismo, de Paul Singer.",
+    "description": "Este livro é uma referência fundamental no debate sobre cooperativismo e economia solidária (para diferenciar de inclusão produtiva e assistencialismo), pois apresenta a economia solidária como parte do processo histórico de revolução social socialista, formada por uma “constelação de formas democráticas e coletivas de produzir, distribuir, poupar e investir” (p. 181), que emergem no “interstício do sistema capitalista”, em iniciativas econômicas coletivas (cooperativas, associações, empresas recuperadas e grupos informais), baseadas nos princípios da autogestão, cooperação e solidariedade.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://paulsinger.com.br/uma-utopia-militante/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-014",
+    "date_label": "1999",
+    "date_sort": "1999-01-01",
+    "year": 1999,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "UNITRABALHO",
+    "title": "Ampliação da Rede Unitrabalho",
+    "description": "A Rede Unitrabalho cria núcleos em 78 universidades do país, desenvolvendo programas voltados aos interesses e às necessidades dos/as trabalhadores/as.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://sapientia.pucsp.br/handle/handle/3875"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-015",
+    "date_label": "1999",
+    "date_sort": "1999-01-01",
+    "year": 1999,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "ADS-CUT",
+    "title": "Criação da ADS-CUT",
+    "description": "Criação da Agência de Desenvolvimento Solidário da Central Única dos Trabalhadores (ADS-CUT).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.desenvolvimentosolidario.org.br/institucional"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://www.desenvolvimentosolidario.org.br/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-016",
+    "date_label": "1999",
+    "date_sort": "1999-01-01",
+    "year": 1999,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação da ITCP da UFJF",
+    "description": "Criação da ITCP da Universidade Federal de Juiz de Fora (UFJF), nomeada de Incubadora Tecnológica de Cooperativas Populares (Intecoop).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://revistas.unilasalle.edu.br/index.php/Dialogo/article/view/107/123"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-017",
+    "date_label": "1999",
+    "date_sort": "1999-01-01",
+    "year": 1999,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação da ITCP da UNEB",
+    "description": "Criação da ITCP da Universidade do Estado da Bahia (UNEB).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://revistas.unilasalle.edu.br/index.php/Dialogo/article/view/107/123"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-018",
+    "date_label": "1999",
+    "date_sort": "1999-01-01",
+    "year": 1999,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Lei das Cooperativas Sociais",
+    "description": "Sancionada a Lei nº 9.867, de 10 de novembro de 1999, que dispõe sobre a criação e o funcionamento de Cooperativas Sociais, visando à integração social dos cidadãos. Essa legislação complementa a Lei Geral do Cooperativismo, Lei nº 5.764, de 16 de dezembro de 1971, que define a Política Nacional de Cooperativismo, institui o regime jurídico das sociedades cooperativas e dá outras providências.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-5764-16-dezembro-1971-357788-norma-pl.html"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9867-10-novembro-1999-369585-norma-pl.html"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-019",
+    "date_label": "2000",
+    "date_sort": "2000-01-01",
+    "year": 2000,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "Concluída a 1ª edição do Proninc",
+    "description": "Formação e consolidação das primeiras incubadoras da Rede de ITCPs (UFRJ, UFC, UFJF, UFRPE, USP e UNEB), com recursos da FBB e da Finep.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://revistas.unilasalle.edu.br/index.php/Dialogo/article/view/107"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-020",
+    "date_label": "Março de 2000",
+    "date_sort": "2000-03-01",
+    "year": 2000,
+    "date_precision": "month",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "UNISOL",
+    "title": "Criação da Unisol",
+    "description": "Criação da Central de Cooperativas e Empreendimentos Solidários (Unisol), com apoio institucional do Sindicato dos Metalúrgicos do ABC e de Sorocaba e do Sindicato dos Químicos do ABC.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://unisolbrasil.org.br/unisol/#quem-somos"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-021",
+    "date_label": "2001",
+    "date_sort": "2001-01-01",
+    "year": 2001,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Atuação das ITCPs com governo locais",
+    "description": "Atuação das ITCPs junto a governo locais, contribuindo na implementação de programas de geração de trabalho e renda, por exemplo: Programa Oportunidade Solidária da Secretaria de Desenvolvimento, Trabalho e Solidariedade da Prefeitura de São Paulo.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://www.prefeitura.sp.gov.br/arquivos/urbal/0016/eixo1_PR.pdf"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://www.scielo.br/j/es/a/TDsxdKm3C3QHP4dFqxTySkM/"
+      },
+      {
+        "label": "Fonte 3",
+        "url": "http://sites.poli.usp.br/p/augusto.neiva/nesol/Publicacoes/Anais%20-%20Grava%C3%A7%C3%A3o/arquivos%20III%20Encontro/Tra-5.htm"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-022",
+    "date_label": "2001",
+    "date_sort": "2001-01-01",
+    "year": 2001,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "FBES",
+    "title": "Criação do GT Brasileiro de Economia Solidária",
+    "description": "O GT Brasileiro de Economia Solidária dará origem ao Fórum Brasileiro de Economia Solidária (FBES), em processo histórico de organização social impulsionado no I Fórum Social Mundial (I FSM), em debate sobre “Economia Popular Solidária e Autogestão”, com 1.500 participantes, tratando da auto-organização de trabalhadores/as, políticas públicas e perspectivas econômicas e sociais.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/linha-de-tempo/"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-023",
+    "date_label": "2001",
+    "date_sort": "2001-01-01",
+    "year": 2001,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Projeto ICCO",
+    "description": "Execução de um projeto conjunto de pesquisa sobre as diferentes metodologias das incubadoras universitárias, financiado pela Interchurch Organization for Development Cooperation (ICCO), da Holanda, em parceria com Unitrabalho e Rede de ITCPs, que seguem trabalhando como redes universitárias autônomas.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5113516"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-024",
+    "date_label": "2002",
+    "date_sort": "2002-01-01",
+    "year": 2002,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Ampliação da Rede de ITCPs",
+    "description": "Ampliação da Rede de ITCPs, com mais de 20 incubadoras em universidades em diversas regiões do país, com projetos com governo locais, apesar da descontinuidade da política pública federal com o Proninc.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://revistas.unilasalle.edu.br/index.php/Dialogo/article/view/107"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "http://antares.ucpel.tche.br/nesic/caminhandoqsefazcaminho.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-025",
+    "date_label": "2002",
+    "date_sort": "2002-01-01",
+    "year": 2002,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "NACIONAL",
+    "title": "Carta ao Governo Lula intitulada “Economia Solidária como Estratégia Política de Desenvolvimento”.",
+    "description": "Construção de documento apresentado ao recém-eleito Governo Lula, com importante atuação das universidades, junto com os movimentos sociais e organizações da sociedade civil.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/linha-de-tempo/"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-026",
+    "date_label": "2002",
+    "date_sort": "2002-01-01",
+    "year": 2002,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação do NESOL-USP",
+    "description": "O Núcleo de Apoio às Atividades de Cultura e Extensão em Economia Solidária (NACE/NESOL), da Universidade de São Paulo (USP), foi criado junto à Pró-reitoria de Cultura e Extensão da USP com o objetivo de apoiar as atividades e os métodos educacionais e formativos, extensionistas e de pesquisas para o desenvolvimento da Economia Solidária no Brasil, em parceria com a ITCP/USP.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www5.usp.br/tag/nesol/"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://cirandas.net/nesol-usp/quem-somos"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-027",
+    "date_label": "2002",
+    "date_sort": "2002-01-01",
+    "year": 2002,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Contexto",
+    "event_subtype": "NACIONAL",
+    "title": "Eleição do Governo Lula (PT)",
+    "description": "Inauguração de um período de ampliação do sistema universitário no país e de fortalecimento da extensão nas instituições de Ensino Superior (IES), com políticas públicas que apoiaram as iniciativas universitárias de tecnologia social e economia solidária, incluindo a retomada do Proninc.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://portalantigo.ipea.gov.br/portal/images/stories/PDFs/TDs/td_1682.pdf"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-028",
+    "date_label": "2002",
+    "date_sort": "2002-01-01",
+    "year": 2002,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "UNITRABALHO",
+    "title": "I Encontro Nacional da Unitrabalho de Economia Solidária",
+    "description": "O Encontro foi também chamado de “Primeira Conferência Nacional de Economia Solidária da Unitrabalho” e ocorreu em São Paulo, em dezembro de 2002.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://base.socioeco.org/docs/_img_pdf_sobre-concepcao-de-incubadora-universitaria-de-empreendimentos.pdf"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://base.socioeco.org/docs/reflexoes-sobre-processo-incubacao.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-029",
+    "date_label": "2002",
+    "date_sort": "2002-01-01",
+    "year": 2002,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Novo Código Civil",
+    "description": "Sancionada a Lei nº 10.406, de 10 de janeiro de 2002, que institui o Novo Código Civil, que também trata das cooperativas.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-norma-pl.html"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-030",
+    "date_label": "2002",
+    "date_sort": "2002-01-01",
+    "year": 2002,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Publicação do livro Introdução à Economia Solidária, de Paul Singer",
+    "description": "Neste livro, Singer trata dos fundamentos, das origens históricas, do panorama das experiências de autogestão e cooperativismo, com exemplos em diferentes países, e das perspectivas da economia solidária no mundo e no Brasil.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fpabramo.org.br/wp-content/uploads/2018/04/Introducao-economia-solidaria-WEB-1.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-031",
+    "date_label": "Dezembro de 2002",
+    "date_sort": "2002-12-01",
+    "year": 2002,
+    "date_precision": "month",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "PNES",
+    "title": "I Plenária Nacional de Economia Solidária",
+    "description": "I Plenária Nacional de Economia Solidária, realizada em São Paulo, nos dias 9 e 10 de dezembro de 2002, contando com mais de 200 pessoas e atuação dos movimentos sociais e das universidades, especialmente no apoio a organização, relatoria e debates.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/linha-de-tempo/"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-032",
+    "date_label": "2003",
+    "date_sort": "2003-01-01",
+    "year": 2003,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "SENAES/MTE",
+    "title": "Criação da SENAES/MTE",
+    "description": "A Secretaria Nacional de Economia Solidária do Ministério do Trabalho e Emprego (SENAES/MTE) foi criada para promover as políticas públicas de apoio à economia solidária, com participação social, incluindo a retomada do Proninc e a criação de programas no campo de formação, assessoria e fomento, tendo como Secretário Nacional o professor Paul Singer (ITCP/USP).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://claudioautogestao.com.br/wp-content/uploads/2014/04/PNQ.pdf"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-033",
+    "date_label": "2003",
+    "date_sort": "2003-01-01",
+    "year": 2003,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "Criação do Comitê Gestor do Proninc e retomada",
+    "description": "Com a participação da Finep, FBB, COEP, das duas redes de incubadoras universitárias (Rede Unitrabalho e Rede de ITCPs), incluindo também o Fórum de Pró-Reitores de Extensão (FORPROEX), juntamente com a SENAES/MTE e os ministérios mobilizados pela secretaria (Desenvolvimento Social, Saúde, Educação, Cultura, Pesca e Aquicultura, Justiça e Turismo), foi formado o Comitê Gestor do Proninc, que passa atuar por sua retomada.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://ia800101.us.archive.org/14/items/AvaliacaoProninc/Avalia%c3%a7%c3%a3o%20do%20PRONIN%202011%20_%20IADH.pdf"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-034",
+    "date_label": "2003",
+    "date_sort": "2003-01-01",
+    "year": 2003,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação do Soltec/UFRJ",
+    "description": "O Núcleo de Solidariedade Técnica da Universidade Federal do Rio de Janeiro (Soltec/UFRJ) é um núcleo interdisciplinar de extensão, pesquisa e ensino, que desenvolve projetos em rede com abordagem territorial e participativa nos campos da Tecnologia Social e da Economia Solidária, visando a construção de políticas públicas para a equidade social e o equilíbrio ambiental.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.nides.ufrj.br/index.php/programas/soltec"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-035",
+    "date_label": "2003",
+    "date_sort": "2003-01-01",
+    "year": 2003,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "I Encontro Internacional de Economia Solidária do NESOL-USP",
+    "description": "Os Encontros Internacionais de Economia Solidária, organizados pelo NESOL-USP, em 7 edições, em 2003, 2004, 2005, 2006, 2007, 2008 e 2011, foram, ao longo desse período, o principal espaço nacional de debate acadêmico sobre o tema, envolvendo pesquisadores, estudantes, professores, trabalhadores/as e militantes de movimentos sociais e organizações populares.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://cirandas.net/nesol-usp/eventos/i-eies-2003"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-036",
+    "date_label": "Janeiro de 2003",
+    "date_sort": "2003-01-01",
+    "year": 2003,
+    "date_precision": "month",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "PNES",
+    "title": "II Plenária Nacional de Economia Solidária",
+    "description": "Em janeiro de 2003, o Fórum Social Mundial, organizado em Porto Alegre/RS, foi um marco de mobilizações, encontros e construção de estratégias do campo da Economia Solidária. A II PNES foi coordenada pelo GT Brasileiro de Economia Solidária e reuniu cerca de 800 pessoas de todo o país e representantes internacionais, com importante apoio de universidades e movimentos sociais. O intuito de criar uma instância nacional se fortaleceu e, pela primeira vez, foi construída uma agenda de mobilização nacional, envolvendo estratégias de discussão pelos estados para a composição permanente de um fórum nacional.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/linha-de-tempo/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-037",
+    "date_label": "2003",
+    "date_sort": "2003-01-01",
+    "year": 2003,
+    "date_precision": "year",
+    "cycle_id": "ciclo-1",
+    "cycle_title": "Emergência das iniciativas nas universidades",
+    "cycle_period": "1993–2002",
+    "event_type": "Contexto",
+    "event_subtype": "NACIONAL",
+    "title": "Início do Governo Lula I",
+    "description": "Inicia-se um período de combate à miséria e estruturação social, estabelecendo as bases institucionais da economia solidária.",
+    "source": [
+      {
+        "label": "Governo Lula (2003–2011) – Wikipédia, a enciclopédia livre",
+        "url": null
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-038",
+    "date_label": "2003",
+    "date_sort": "2003-01-01",
+    "year": 2003,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PNQ",
+    "title": "PNQ de Economia Solidária com ANTEAG e ITCP-USP",
+    "description": "Projeto da ANTEAG com a ITCP-USP de desenvolvimento de metodologias de qualificação em autogestão para empresas recuperadas por trabalhadores/as, cooperativas e associações, no âmbito do Plano Nacional de Qualificação (PNQ).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://claudioautogestao.com.br/wp-content/uploads/2014/04/PNQ.pdf"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:5d57f15d-7daa-4685-9693-926903143c21"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-039",
+    "date_label": "2003",
+    "date_sort": "2003-01-01",
+    "year": 2003,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PROEXT/MEC",
+    "title": "Recriação do PROEXT/MEC",
+    "description": "Recriação do Programa de Extensão Universitária (PROEXT), articulado no Ministério da Educação (MEC), de apoio às iniciativas extensionistas universitárias. Com esse programa, a extensão ganha dimensão de política pública em âmbito nacional e torna-se espaço de conexão entre universidade, Estado, ciência e sociedade.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://repositorio.ufu.br/bitstream/123456789/13999/1/ProgramaExtensaoUniversitariaProex.pdf"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-040",
+    "date_label": "Junho de 2003",
+    "date_sort": "2003-06-01",
+    "year": 2003,
+    "date_precision": "month",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "PNES",
+    "title": "III Plenária Nacional de Economia Solidária",
+    "description": "A III PNES, organizada em Brasília, com processo preparatório de mobilização em 17 estados e a participação de 900 pessoas de todo o país, foi o marco de criação da denominação Fórum Brasileiro de Economia Solidária (FBES), com atuação de universidades e movimentos sociais na organização e nos debates.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/linha-de-tempo/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-041",
+    "date_label": "2004",
+    "date_sort": "2004-01-01",
+    "year": 2004,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "PROCOAS/AUGM",
+    "title": "Criação do Comitê PROCOAS/AUGM",
+    "description": "A criação do Comitê Processos Cooperativos e Iniciativas Econômicas Associativas (PROCOAS) na Associação de Universidades do Grupo de Montevidéu (AUGM) teve o objetivo de construir um espaço acadêmico para o desenvolvimento de ensino, pesquisa e distintas iniciativas da economia social e solidária no âmbito do Mercosul.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://grupomontevideo.org/ndca/caprocesoscooperativos/?page_id=18"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://www.marilia.unesp.br/Home/Publicacoes/trabalho%20associado_e-book.pdf"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-042",
+    "date_label": "2004",
+    "date_sort": "2004-01-01",
+    "year": 2004,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "I ENEDS",
+    "description": "I Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS), com o tema “Engenharia e desenvolvimento social: elaboração, monitoramento e avaliação de projetos solidários”, organizado na UFRJ e que passa a ter edições anuais, com a participação de estudantes, pesquisadores, professores e profissionais da engenharia, visando tratar da atuação nos campos de tecnologia social, engenharia popular e economia solidária.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://www.revistacts.net/wp-content/uploads/2020/03/vol15-nro43-09alvear.pdf"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-043",
+    "date_label": "2004",
+    "date_sort": "2004-01-01",
+    "year": 2004,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "II Encontro Internacional de Economia Solidária do NESOL-USP",
+    "description": "O II EIES tratou do marco conceitual da Economia Solidária no Brasil, com a participação de estudantes, trabalhadores/as e professores/as de várias regiões do país, e também de movimentos sociais e sindicatos europeus e argentinos (como Legacoop/Itália, MNER/Argentina, Daniel Mothé e Simon Lequeux/França).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://cirandas.net/nesol-usp/eventos/ii-eies-2004"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-044",
+    "date_label": "Maio de 2004",
+    "date_sort": "2004-05-01",
+    "year": 2004,
+    "date_precision": "month",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "SENAES/MTE",
+    "title": "Publicação pela SENAES/MTE",
+    "description": "Publicação do artigo de Paul Singer, intitulado “É possível levar o desenvolvimento a comunidades pobres?”, com argumentos para orientar as políticas de economia solidária como estratégia de desenvolvimento, a partir da autogestão e da cooperação de trabalhadores/as.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://www.ceeja.ufscar.br/desen_pobres_singer#:~:text=Desenvolver%20uma%20comunidade%20pobre%20%C3%A9"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-045",
+    "date_label": "Agosto de 2004",
+    "date_sort": "2004-08-01",
+    "year": 2004,
+    "date_precision": "month",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "FBES",
+    "title": "I Encontro Nacional dos Empreendimentos de Economia Solidária",
+    "description": "Evento realizado em Brasília, com a participação de mais de 1.500 trabalhadores/as da economia solidária, com apoio de universidades e movimentos sociais.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/historico/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-046",
+    "date_label": "2005",
+    "date_sort": "2005-01-01",
+    "year": 2005,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "SIES",
+    "title": "Criação do SIES da SENAES/MTE",
+    "description": "Criação do Sistema de Informação em Economia Solidária no Brasil (SIES) e do Atlas da Economia Solidária, pela SENAES/MTE, com importante apoio das universidades na sua elaboração e implementação, permitiu conhecer a abrangência e as diversidades das iniciativas de economia solidária no país.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://base.socioeco.org/docs/sies_atlas_parte_1.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-047",
+    "date_label": "2005",
+    "date_sort": "2005-01-01",
+    "year": 2005,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "II ENEDS",
+    "description": "O II Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS), organizado na Universidade Federal do Rio de Janeiro (UFRJ), com estudantes, pesquisadores, professores e profissionais da engenharia, teve como tema “Tecnologia e desenvolvimento social e solidário”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-048",
+    "date_label": "2005",
+    "date_sort": "2005-01-01",
+    "year": 2005,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "III Encontro Internacional de Economia Solidária do NESOL-USP",
+    "description": "O III Encontro Internacional do NESOL-USP, com o tema “Desenvolvimento local, trabalho e autonomia”, teve a participação da Aliança Internacional Cooperativa (ACI), da Reunião Especializada de Cooperativas do Mercosul frente à União Europeia (RECM), de trabalhadores/as de empresas recuperadas e cooperativas (Usina Catende, CooperMinas e TextilCooper), do BNDES/PNUD (Tânia Zapata), da CONCRAB/MST (Pedro Christoffoli), da SENAES/MTE (Paul Singer e Fernando Kleiman) e de estudantes, pesquisadores e professores universitários, como Jacob Lima (UFSCar), Rosangela Barbosa (UFRJ) e Ladislau Dowbor (PUC/SP). Resultou na publicação do livro Economia Solidária e Autogestão: Encontros Internacionais, vol. 1, organizado por Sylvia Leser de Mello.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://cirandas.net/nesol-usp/eventos/iii-eies-2005"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-049",
+    "date_label": "2005",
+    "date_sort": "2005-01-01",
+    "year": 2005,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PROEXT/MEC",
+    "title": "Inclusão do Tema da Economia Solidária no PROEXT/MEC",
+    "description": "Importante política pública de apoio às iniciativas extensionistas universitárias, incluindo o campo das economias emancipatórias solidárias, como as incubadoras tecnológicas de cooperativas populares e os núcleos atuantes no tema.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://repositorio.ufu.br/bitstream/123456789/13999/1/ProgramaExtensaoUniversitariaProex.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-050",
+    "date_label": "2005",
+    "date_sort": "2005-01-01",
+    "year": 2005,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "Novas chamadas do Proninc",
+    "description": "Nesta segunda fase do Proninc, de 2003 a 2006, foram apoiadas 43 incubadoras universitárias pelo país. De 19 iniciativas, com o fomento da política pública, 43 incubadoras passam a existir e atuar em universidades brasileiras no apoio à economia solidária (chamadas 2003 e 2005).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://revistas.unilasalle.edu.br/index.php/Dialogo/article/view/107"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-051",
+    "date_label": "2006",
+    "date_sort": "2006-01-01",
+    "year": 2006,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "CNES",
+    "title": "Criação do CNES",
+    "description": "O Conselho Nacional de Economia Solidária (CNES) foi criado pelo Decreto nº 5.811, de 21 de junho de 2006, que dispõe sobre a sua composição, estruturação, competência e funcionamento.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/decret/2006/decreto-5811-21-junho-2006-543607-norma-pe.html"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-052",
+    "date_label": "2006",
+    "date_sort": "2006-01-01",
+    "year": 2006,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "CONAES",
+    "title": "I CONAES",
+    "description": "A I Conferência Nacional de Economia Solidária (CONAES) teve como tema “Economia Solidária como estratégia e política de desenvolvimento” e foi um espaço de consulta à sociedade, convocado pelo governo federal, com ampla participação de trabalhadores/as, de redes e iniciativas universitárias e movimentos sociais, realizado em Brasília, com a participação de 1.000 delegados de todo o país, eleitos em conferências estaduais.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.ipea.gov.br/participacao/images/pdfs/conferencias/Economia_Solidaria/caderno_propostas_1_conferencia_economia_solidaria.pdf"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-053",
+    "date_label": "2006",
+    "date_sort": "2006-01-01",
+    "year": 2006,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "I Congresso da Rede de ITCPs",
+    "description": "I Congresso da Rede de ITCPs, ocorrido em Recife.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:32feac54-881b-4778-b88d-59421d10398c"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-054",
+    "date_label": "2006",
+    "date_sort": "2006-01-01",
+    "year": 2006,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "III ENEDS",
+    "description": "O III Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema \"A tecnologia na geração de trabalho e renda no Brasil”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-055",
+    "date_label": "2006",
+    "date_sort": "2006-01-01",
+    "year": 2006,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "IV Encontro Internacional de Economia Solidária do NESOL-USP",
+    "description": "O IV EIES teve como tema “Integração da América Latina, educação e política do movimento” e contou com a participação de Michael Lebowitz (Simon Fraser University/Canadá), Kelly Pereyra (UBA/Argentina), Jose Piñeiro (CUDECOOP/Uruguai), Silvia Diaz (Coop. La Cacerola/Mesa/Argentina), Maria Malva (BanMujer/Venezuela), Lia Tiriba (UFF/RJ) e Nildo Ouriques (UFSC) e estudantes, pesquisadores e trabalhadores do Brasil e de outros países, como Argentina, Canadá, México, Uruguai e Venezuela.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://cirandas.net/nesol-usp/eventos/iv-eies-2006"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-056",
+    "date_label": "2006",
+    "date_sort": "2006-01-01",
+    "year": 2006,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Lei da Agricultura Familiar",
+    "description": "Sancionada a Lei nº 11.326, de 24 de julho de 2006, que estabelece as diretrizes para a formulação da Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11326-24-julho-2006-544830-norma-pl.html"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-057",
+    "date_label": "2007",
+    "date_sort": "2007-01-01",
+    "year": 2007,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "1ª Avaliação Proninc",
+    "description": "A avaliação foi realizada pela Federação de Órgãos para Assistência Social e Educacional (FASE), organização não governamental, e resultou no primeiro relatório de avaliação das ITCPs, intitulado “Diagnóstico e impactos do Programa Nacional de Incubadoras de Cooperativas Populares”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://ia800101.us.archive.org/14/items/AvaliacaoProninc/Fase%20Avalia%c3%a7%c3%a3o%20Proninc%202007.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-058",
+    "date_label": "2007",
+    "date_sort": "2007-01-01",
+    "year": 2007,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Contexto",
+    "event_subtype": "NACIONAL",
+    "title": "Início do Governo Lula II (Reeleição)",
+    "description": "Período de expansão e consolidação do crescimento, fortalecendo a articulação nacional da economia solidária",
+    "source": [
+      {
+        "label": "Governo Lula (2003–2011) – Wikipédia, a enciclopédia livre",
+        "url": null
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-059",
+    "date_label": "2007",
+    "date_sort": "2007-01-01",
+    "year": 2007,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "IV ENEDS",
+    "description": "O IV Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Outra universidade, outra economia”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-060",
+    "date_label": "2007",
+    "date_sort": "2007-01-01",
+    "year": 2007,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "Novas chamadas do Proninc",
+    "description": "A ampliação do Proninc (com chamadas, em 2007, para apoio a antigas e novas incubadoras universitárias), executada pela Finep em parceria com SENAES/MTE e FBB, financiou 27 incubadoras universitárias e 36 novas iniciativas em diversas regiões do país.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://www.finep.gov.br/apoio-e-financiamento-externa/historico-de-programa/proninc"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-061",
+    "date_label": "2007",
+    "date_sort": "2007-01-01",
+    "year": 2007,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "V Encontro Internacional de Economia Solidária do NESOL-USP",
+    "description": "Com o tema “Discurso e Prática da Economia Solidária” e debates com Sylvia Leser (NESOL/Instituto de Psicologia/USP), Andréa Chinazzo (Observatório Mercosur), Paul Singer (SENAES/MTE), Pedro Eckman (Intervozes), Alexandra Stenzel (Universidade de Kassel/Alemanha), Sidney Lianza (Soltec/UFRJ), Reinaldo Pacheco (PROEP/USP), Arilson Favareto (UFABC/Plural Cooperativa), Márcia Souza (Cooperativa Justa Trama), Flávia Shilling (FE/USP).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://cirandas.net/nesol-usp/eventos/v-eies-2007"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-062",
+    "date_label": "2008",
+    "date_sort": "2008-01-01",
+    "year": 2008,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "V ENEDS",
+    "description": "O V Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Os impactos da engenharia e os limites da sustentabilidade”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-063",
+    "date_label": "2008",
+    "date_sort": "2008-01-01",
+    "year": 2008,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "VI Encontro Internacional de Economia Solidária do NESOL-USP",
+    "description": "Com o tema “Economia Solidária e Modelo de Desenvolvimento” e debates com Sylvia Leser (NESOL/ Instituto de Psicologia/USP), Sonia Kruppa (NESOL/FE/USP), Andres Antillano (Comite de Tierras Urbanas/Venezuela), Antonio Cruz (Universidade Católica de Pelotas/RS), Fabio Sanchez (SENAES/MTE), Daniel Tygel (FBES), Gilmar Mauro (MST), Juan Sebastián Roldán (Vice-ministro de Governo do Equador), João Machado (PUC/SP), Pablo Ortellado (Epidemia/GPOPAI-USP), Sérgio Vaz (Cooperifa), Ociel Alí López (Ávila TV/Caracas), Vanderli Pinheiro (APAT/MG) e Paul Singer (SENAES/MTE). Publicação do livro Economia Solidária e Autogestão: Encontros Internacionais, vol. 2, organizado por Sylvia Leser de Mello, Estela Maria Barbieri e Vanessa Moreira Sígolo.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://cirandas.net/nesol-usp/eventos/vi-eies-2008"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-064",
+    "date_label": "Março de 2008",
+    "date_sort": "2008-03-01",
+    "year": 2008,
+    "date_precision": "month",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "PNES",
+    "title": "IV Plenária Nacional de Economia Solidária",
+    "description": "A IV PNES contou com a participação de trabalhadores/as, movimentos sociais, organizações da sociedade civil e a atuação da Rede de ITCPs e da Rede Unitrabalho, que compunham a coordenação nacional do FBES.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/linha-de-tempo/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-065",
+    "date_label": "Setembro de 2008",
+    "date_sort": "2008-09-01",
+    "year": 2008,
+    "date_precision": "month",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "1° Seminário Nacional de Acompanhamento do Proninc",
+    "description": "Primeiro seminário nacional de acompanhamento do Programa, realizado em Brasília, pelo Comitê Gestor do Proninc.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://ia600101.us.archive.org/14/items/AvaliacaoProninc/Avalia%c3%a7%c3%a3o%20do%20PRONIN%202011%20_%20IADH.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-066",
+    "date_label": "Dezembro de 2008",
+    "date_sort": "2008-12-01",
+    "year": 2008,
+    "date_precision": "month",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "II Congresso da Rede de ITCPs",
+    "description": "O II Congresso da Rede de ITCPs, com o tema “Economia Solidária e a Política da Economia Solidária”, foi realizado no Instituto de Psicologia da Universidade de São Paulo (IP/USP).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/2008/12/08/ii-congresso-da-rede-de-itcps/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-067",
+    "date_label": "2009",
+    "date_sort": "2009-01-01",
+    "year": 2009,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Ampliação de projetos das ITCPs com movimentos sociais",
+    "description": "Novos projetos das ITCPs fortalecem a ação conjunta com movimentos sociais, em especial com os catadores de materiais recicláveis.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://prceu.usp.br/wp-content/uploads/2021/04/Publicacao_20_anos_ITCP.pdf"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://periodicos.ufrn.br/extensaoesociedade/article/view/1891"
+      },
+      {
+        "label": "Fonte 3",
+        "url": "https://www.proec.unicamp.br/extensionando/extensionando-itcp/#:~:text=O%20principal%20objetivo%20do%20programa"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-068",
+    "date_label": "2009",
+    "date_sort": "2009-01-01",
+    "year": 2009,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "BANCOS COMUNITÁRIOS",
+    "title": "Apoio à criação de Bancos Comunitários de Desenvolvimento",
+    "description": "Atuação das universidades em parceria com movimentos sociais para criação e disseminação dessa importante estratégia de finanças solidárias, criada pelo Banco Palmas, com a participação do NESOL-USP, movimentos de moradia em São Paulo e diversos parceiros pelo país.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://www.jornaldocampus.usp.br/index.php/2009/07/incubadora-da-usp-implementa-bancos-comunitarios-na-cidade-de-sao-paulo/"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://www5.usp.br/noticias/sociedade/nucleo-de-economia-solidaria-da-usp-discute-bancos-comunitarios/"
+      },
+      {
+        "label": "Fonte 3",
+        "url": "https://www.youtube.com/watch?v=snmZd79g-7A"
+      },
+      {
+        "label": "Fonte 4",
+        "url": "https://www.youtube.com/watch?v=zoy5ytG-xQw"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-069",
+    "date_label": "2009",
+    "date_sort": "2009-01-01",
+    "year": 2009,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "Novas chamadas do Proninc",
+    "description": "Novas chamadas do Proninc (2009) dão apoio a 64 incubadoras (40 da Rede de ITCPs) e são registradas 80 incubadoras universitárias no Brasil.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://nides.ufrj.br/images/RelatorioProninc/Avaliacao_Proninc_2017.pdf"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://revistas.unilasalle.edu.br/index.php/Dialogo/article/view/107"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-070",
+    "date_label": "2009",
+    "date_sort": "2009-01-01",
+    "year": 2009,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "VI ENEDS",
+    "description": "VI Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) com o tema “O que a engenharia tem a ver com desenvolvimento social”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-071",
+    "date_label": "2010",
+    "date_sort": "2010-01-01",
+    "year": 2010,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "NACIONAL",
+    "title": "Decreto do Sistema Nacional de Comércio Justo (SNCJ)",
+    "description": "Sancioado o Decreto nº 7.358, de 17 de novembro de 2010, que institui o Sistema Nacional do Comércio Justo e Solidário (SCJS) e cria a sua Comissão Gestora Nacional.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7358-17-novembro-2010-609510-norma-pe.html"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-072",
+    "date_label": "2010",
+    "date_sort": "2010-01-01",
+    "year": 2010,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "PRONINC",
+    "title": "Decreto sobre o Proninc",
+    "description": "O Governo Federal sanciona o Decreto nº 7.357, de 17 de dezembro de 2010, que estabelece como objetivos do Proninc: I. geração de trabalho e renda, a partir da organização do trabalho, com foco na autogestão e dentro dos princípios de autonomia dos empreendimentos econômicos solidários; II. construção de referencial conceitual e metodológico acerca de processos de incubação e de acompanhamento de empreendimentos econômicos solidários pós-incubação; III. articulação e integração de políticas públicas e outras iniciativas para a promoção do desenvolvimento local e regional; IV. desenvolvimento de novas metodologias de incubação de empreendimentos econômicos solidários articuladas a processos de desenvolvimento local ou territorial; V. formação de discentes universitários em economia solidária; VI. criação de disciplinas, cursos, estágios e outras ações para a disseminação da economia solidária nas instituições de ensino superior.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2010/Decreto/D7357.htm1"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7357-17-novembro-2010-609509-norma-pe.html"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-073",
+    "date_label": "2010",
+    "date_sort": "2010-01-01",
+    "year": 2010,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "CONAES",
+    "title": "II CONAES",
+    "description": "A II Conferência Nacional de Economia Solidária (CONAES), com o tema “Pelo direito de produzir e viver em cooperação de maneira sustentável”, foi organizada em Brasilia, em junho de 2010.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.ipea.gov.br/participacao/images/pdfs/conferencias/Economia_Solidaria_II/deliberacoes_2_conferencia_economia_solidaria.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-074",
+    "date_label": "2010",
+    "date_sort": "2010-01-01",
+    "year": 2010,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Lei da Assistência Técnica e Extensão Rural",
+    "description": "Sancionada a Lei nº 12.188, de 11 de janeiro de 2010, que institui a Política Nacional de Assistência Técnica e Extensão Rural para a Agricultura Familiar e Reforma Agrária (PNATER) e o Programa Nacional de Assistência Técnica e Extensão Rural na Agricultura Familiar e na Reforma Agrária (PRONATER), altera a Lei nº 8.666, de 21 de junho de 1993, e dá outras providências.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2010/lei-12188-11-janeiro-2010-600192-norma-pl.html"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-075",
+    "date_label": "2010",
+    "date_sort": "2010-01-01",
+    "year": 2010,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "VII ENEDS",
+    "description": "O VII Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Troca de saberes entre os Vales e o Brasil”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-076",
+    "date_label": "Maio de 2010",
+    "date_sort": "2010-05-01",
+    "year": 2010,
+    "date_precision": "month",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Ação de universidade",
+    "event_subtype": "UNITRABALHO",
+    "title": "II Encontro Nacional da Unitrabalho de Economia Solidária",
+    "description": "Com o tema “Economia Solidária e Desenvolvimento Regional Sustentável: desafios para a incubação de empreendimentos”, o encontro tratou do combate às desigualdades e à pobreza por meio da economia solidária.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.ufrb.edu.br/portal/noticias/1749-ii-conferencia-nacional-de-economia-solidaria-da-unitrabalho"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-077",
+    "date_label": "2011",
+    "date_sort": "2011-01-01",
+    "year": 2011,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "2ª Avaliação do Proninc",
+    "description": "A segunda avaliação foi realizada pelo Instituto de Assessoria para o Desenvolvimento Humano (IADH), e, conforme o “Relatório da II Avaliação do Proninc”, foram registradas 77 incubadoras universitárias apoiadas pelo Programa, das quais 41 são vinculadas à Rede de ITCPs.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://ia800101.us.archive.org/14/items/AvaliacaoProninc/Avalia%c3%a7%c3%a3o%20do%20PRONIN%202011%20_%20IADH.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-078",
+    "date_label": "2011",
+    "date_sort": "2011-01-01",
+    "year": 2011,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação do GPERT",
+    "description": "A criação do Grupo de Pesquisa e Extensão com Empresas Recuperadas por Trabalhadores/as (GPERT) envolveu pesquisadores de 10 universidades brasileiras para a realização do primeiro levantamento nacional das experiências de recuperação de empresas por trabalhdaores/as, com financiamento do CNPq. Publicação do livro Empresas recuperadas por trabalhadores no Brasil, organizado por Flávio Chedid Henriques et al.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://gprecuperadas.milharal.org/"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://portalantigo.ipea.gov.br/agencia/images/stories/PDFs/livros/201216_livro_dinamicas_da_economia_cap07.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-079",
+    "date_label": "2011",
+    "date_sort": "2011-01-01",
+    "year": 2011,
+    "date_precision": "year",
+    "cycle_id": "ciclo-2",
+    "cycle_title": "Institucionalização das políticas públicas",
+    "cycle_period": "2003–2010",
+    "event_type": "Contexto",
+    "event_subtype": "NACIONAL",
+    "title": "Início do Governo Dilma I",
+    "description": "Inicia-se um período de discussão e acúmulo quanto ao marco legal da economia solidária.",
+    "source": [
+      {
+        "label": "Governo Dilma Rousseff – Wikipédia, a enciclopédia livre",
+        "url": null
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-080",
+    "date_label": "2011",
+    "date_sort": "2011-01-01",
+    "year": 2011,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Lei de Conservação Ambiental e Programa de Fomento às Atividades Produtivas Rurais",
+    "description": "Sancionada a Lei nº 12.512, de 14 de outubro de 2011, que institui o Programa de Apoio à Conservação Ambiental e o Programa de Fomento às Atividades Produtivas Rurais.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12512-14-outubro-2011-611618-norma-pl.html"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-081",
+    "date_label": "2011",
+    "date_sort": "2011-01-01",
+    "year": 2011,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "VII Encontro Internacional de Economia Solidária do NESOL-USP",
+    "description": "Com o tema “Finanças Solidárias e Desenvolvimento Territorial” e debates com Joaquim Mello (Rede Brasileira de Bancos Comunitários/Instituto Palmas), Genauto França Filho (UFBA), Leonora Mol (Ateliê de Idéias/Banco Bem), Dominique Lesaffre (INAISE), Francisco Santiago (Fundos Solidários), Marguerite Mendel (University of Corcordia/Canadá), Marusa Freire (BACEN), Paul Singer (SENAES/MTE), Sylvia Leser e Augusto C. Neiva (NESOL-USP).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://cirandas.net/nesol-usp/eventos/vii-eies"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-082",
+    "date_label": "2011",
+    "date_sort": "2011-01-01",
+    "year": 2011,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "VIII ENEDS",
+    "description": "O VIII Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “O desenvolvimento tecnológico e social do ponto de vista do trabalho”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-083",
+    "date_label": "Março de 2011",
+    "date_sort": "2011-03-01",
+    "year": 2011,
+    "date_precision": "month",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "III Congresso Nacional da Rede de ITCPs",
+    "description": "O III Congresso Nacional da Rede de ITCPs também incluiu a realização do I Simpósio Internacional de Extensão Universitária e Economia Solidária, sediados na Universidade Federal do Rio Grande do Sul (UFRGS).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/2011/04/11/como-foi-o-iii-congresso-da-rede-de-itcps/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-084",
+    "date_label": "2012",
+    "date_sort": "2012-01-01",
+    "year": 2012,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "IX ENEDS",
+    "description": "O IX Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “O Brasil que se quer e os caminhos que se trilham”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-085",
+    "date_label": "2012",
+    "date_sort": "2012-01-01",
+    "year": 2012,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Lei das Cooperativas de Trabalho",
+    "description": "Sancionada a Lei nº 12.690, de 19 de julho de 2012, que dispõe sobre a organização e o funcionamento das Cooperativas de Trabalho e institui o Programa Nacional de Fomento às Cooperativas de Trabalho (Pronacoop).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12690-19-julho-2012-773882-norma-pl.html"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-086",
+    "date_label": "Dezembro de 2012",
+    "date_sort": "2012-12-01",
+    "year": 2012,
+    "date_precision": "month",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "PNES",
+    "title": "V Plenária Nacional de Economia Solidária",
+    "description": "A V PNES ocorreu em Luziânia/GO e teve a participação de cerca de 600 trabalhadores/as, representantes escolhidos nas etapas locais e estaduais, e convidados da Comissão Organizadora Nacional, com o apoio de universidades e gestores locais e estaduais.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/linha-de-tempo/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-087",
+    "date_label": "2013",
+    "date_sort": "2013-01-01",
+    "year": 2013,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação do NIDES na UFRJ",
+    "description": "O Núcleo Interdisciplinar para o Desenvolvimento Social (NIDES) é um Órgão Suplementar do Centro de Tecnologia da UFRJ, composto por programas e projetos que fundamentam suas ações de extensão, pesquisa, incluindo o Soltec.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://nides.ufrj.br/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-088",
+    "date_label": "2013",
+    "date_sort": "2013-01-01",
+    "year": 2013,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "Novas chamadas do Proninc (com CNPq)",
+    "description": "O Proninc, nesta nova fase, aportou recursos a 84 iniciativas universitárias no país, em parceria com a Rede Unitrabalho e a Rede de ITCPs, com diretrizes da SENAES/MTE e operacionalizada em parceria com o Conselho de Desenvolvimento Científico e Tecnológico (CNPq) e a Secretaria de Ciência e Tecnologia para Inclusão Social do Ministério de Ciência, Tecnologia e Inovação (SECIS/MCTI).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://nides.ufrj.br/images/RelatorioProninc/Avaliacao_Proninc_2017.pdf"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://base.socioeco.org/docs/proninc_relatorio2017.pdf"
+      },
+      {
+        "label": "Fonte 3",
+        "url": "https://portalantigo.ipea.gov.br/agencia/images/stories/PDFs/livros/201216_livro_dinamicas_da_economia_cap09.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-089",
+    "date_label": "2013",
+    "date_sort": "2013-01-01",
+    "year": 2013,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Projeto das ITCPs no tema da saúde mental",
+    "description": "Atuação das ITCPs na temática da saúde mental, como exemplo, no apoio à criação do Ponto de Economia Solidária e Cultura do Butantã, em São Paulo/SP.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://prceu.usp.br/wp-content/uploads/2021/04/Publicacao_20_anos_ITCP.pdf"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "http://cartografiasocialbutanta.fau.usp.br/2020/08/11/ponto/"
+      },
+      {
+        "label": "Fonte 3",
+        "url": "https://youtu.be/qohu0kbUSZI?si=zqYYgjqx1rcMCe91"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-090",
+    "date_label": "2013",
+    "date_sort": "2013-01-01",
+    "year": 2013,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "X ENEDS",
+    "description": "O X Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Engenharia para ver com os olhos do outro”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-091",
+    "date_label": "2014",
+    "date_sort": "2014-01-01",
+    "year": 2014,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "REDES",
+    "title": "Criação da REPOS",
+    "description": "A Rede de Engenharia Popular Oswaldo Sevá (REPOS) articula núcleos universitários e coletivos atuantes nos campos da tecnologia social, economia solidária e engenharia popular, em diálogo com movimentos sociais, grupos populares e trabalhadores/as.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://repos.milharal.org/"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-092",
+    "date_label": "2014",
+    "date_sort": "2014-01-01",
+    "year": 2014,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "CONAES",
+    "title": "III CONAES",
+    "description": "A III Conferência Nacional de Economia Solidária (CONAES) teve como tema “Construindo um Plano Nacional da Economia Solidária para promover o direito de produzir e viver de forma associativa e sustentável”. Elaborado o Primeiro Plano Nacional de Economia Solidária.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://acesso.mte.gov.br/data/files/FF80808148EC2E5E0149C3C1859D324B/ANEXO%20I%20-%20Texto%20de%20Refer%C3%AAncia.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-093",
+    "date_label": "2014",
+    "date_sort": "2014-01-01",
+    "year": 2014,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "XI ENEDS",
+    "description": "O XI Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Repensando a tecnologia e a sustentabilidade da Amazônia”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-094",
+    "date_label": "2015",
+    "date_sort": "2015-01-01",
+    "year": 2015,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "REDES",
+    "title": "Criação da RETEP",
+    "description": "A Rede Tecnológica de Extensão Popular (RETEP) foi criada na Rede Federal de Educação Profissional, Científica e Tecnológica (IFs e CEFETs), com estudantes, servidores técnico-administrativos e docentes, integrando ensino, pesquisa e extensão, com objetivo de tornar o conhecimento científico e tecnológico uma ferramenta de transformação social.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.youtube.com/@retep-redetecnologicadeext1012/about"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-095",
+    "date_label": "2015",
+    "date_sort": "2015-01-01",
+    "year": 2015,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Contexto",
+    "event_subtype": "NACIONAL",
+    "title": "Início do Governo Dilma II (Reeleição)",
+    "description": "Inicia-se um período de resistência democrática e tentativa de preservação das conquistas da economia solidária",
+    "source": [
+      {
+        "label": "Governo Dilma Rousseff – Wikipédia, a enciclopédia livre",
+        "url": null
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-096",
+    "date_label": "2015",
+    "date_sort": "2015-01-01",
+    "year": 2015,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "PRONINC",
+    "title": "Nova chamada do Proninc (com CNPq)",
+    "description": "Seguindo a parceria do Proninc com o CNPq/MCTI, a chamada financiou 22 projetos.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://nides.ufrj.br/images/RelatorioProninc/Avaliacao_Proninc_2017.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-097",
+    "date_label": "2015",
+    "date_sort": "2015-01-01",
+    "year": 2015,
+    "date_precision": "year",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "XII ENEDS",
+    "description": "O XII Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Por trás de cada tecnologia, há sempre uma ideologia”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-098",
+    "date_label": "Abril de 2015",
+    "date_sort": "2015-04-01",
+    "year": 2015,
+    "date_precision": "month",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "III Congresso Nacional da Rede de ITCPs",
+    "description": "O III Congresso Nacional da Rede de ITCPs contou também com a organização do II Simpósio Internacional de Extensão Universitária e Economia Solidária, na Escola de Administração da Universidade Federal da Bahia (UFBA).",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://conferencias.ufca.edu.br/index.php/encontros-universitarios/critcpsies"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-099",
+    "date_label": "Julho de 2015",
+    "date_sort": "2015-07-01",
+    "year": 2015,
+    "date_precision": "month",
+    "cycle_id": "ciclo-3",
+    "cycle_title": "Transversalidade e redes",
+    "cycle_period": "2011–2016",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ASSOCIAÇÃO / FUNDAÇÃO",
+    "title": "CONAES",
+    "description": "Realizado pela Associação Brasileira de Pesquisadores da Economia Solidária (ABPES) na Universidade Federal de São Carlos (UFSCar), o Congresso teve como tema “Desafios globais do trabalho com mediação solidária”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://abpes.org/i-conpes/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-100",
+    "date_label": "2016",
+    "date_sort": "2016-01-01",
+    "year": 2016,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Contexto",
+    "event_subtype": "NACIONAL",
+    "title": "Derrubada do Governo Dilma e início do Governo Temer",
+    "description": "Início do processo de desmonte e retrocessos nas políticas públicas, incluindo as de economia solidária.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://pt.wikipedia.org/wiki/Governo_Michel_Temer"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-101",
+    "date_label": "2016",
+    "date_sort": "2016-01-01",
+    "year": 2016,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "XIII ENEDS",
+    "description": "XIII Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Quem faz a tecnologia?”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-102",
+    "date_label": "2017",
+    "date_sort": "2017-01-01",
+    "year": 2017,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "3ª Avaliação do Proninc",
+    "description": "Relatório realizado pelo Nides/UFRJ, incluindo publicação sobre as ITCPs, com balanços sobre as iniciativas e vídeo.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://nides.ufrj.br/index.php/relatorio-proninc"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://nides.ufrj.br/images/Imagens/programas/SOLTEC/Publicacoes/Incubadoras-Tecnologicas_v1_2ed2019.pdf"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-103",
+    "date_label": "2017",
+    "date_sort": "2017-01-01",
+    "year": 2017,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "FEIRAS",
+    "title": "Criação de Feiras de Economia Solidária com apoio das ITCPs",
+    "description": "As feiras sempre foram um espaço importante na economia solidária. Presentes em quase todos os eventos e encontros de economia solidária, são um fértil espaço de trocas, formação coletiva e fortalecimento das experiências e redes. Como exemplo, em 2017, foi criada, em São Paulo, a Feira Agroecológica e Cultural de Mulheres no Butantã.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://prceu.usp.br/congresso/2021/11/25/feira-agroecologica-e-cultural-de-mulheres-no-butanta-construindo-autonomia-e-sustentabilidade/"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://www.youtube.com/watch?v=y2wqnA5pTCw"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-104",
+    "date_label": "2017",
+    "date_sort": "2017-01-01",
+    "year": 2017,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "XIV ENEDS",
+    "description": "O XIV Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Movendo outras engrenagens”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-105",
+    "date_label": "2018",
+    "date_sort": "2018-01-01",
+    "year": 2018,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "XV ENEDS",
+    "description": "O XV Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “O direito à universidade pública, gratuita e de qualidade”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-106",
+    "date_label": "Maio de 2018",
+    "date_sort": "2018-05-01",
+    "year": 2018,
+    "date_precision": "month",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "V Congresso Nacional da Rede de ITCPs",
+    "description": "O V Congresso Nacional da Rede de ITCPs, ocorrido no Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET), no Rio de Janeiro, teve como tema “Universidade e Economia Solidária: Rede ITCPs — 20 anos, ressignificando a universidade no Brasil”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://vcongressoredeitcps.wixsite.com/site"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-107",
+    "date_label": "Setembro de 2018",
+    "date_sort": "2018-09-01",
+    "year": 2018,
+    "date_precision": "month",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ASSOCIAÇÃO / FUNDAÇÃO",
+    "title": "II Congresso de Pesquisadores de Economia Solidária",
+    "description": "Realizado pela Associação Brasileira de Pesquisadores da Economia Solidária (ABPES) na Universidade Federal de São Carlos (UFSCar), o Congresso teve como tema “Solidariedade em trabalho, relações de gênero e preservação ambiental”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "http://conpes.ufscar.br/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-108",
+    "date_label": "2019",
+    "date_sort": "2019-01-01",
+    "year": 2019,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Dia Nacional da Economia Solidária",
+    "description": "Sancionada a Lei nº 13.928, de 10 de dezembro de 2019, que institui o Dia Nacional da Economia Solidária, “a ser comemorado anualmente, no dia 15 de dezembro, em todo o território nacional, pelos empreendimentos econômicos solidários, pela sociedade civil e pelos governos comprometidos com a economia solidária brasileira”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2019/lei-13928-10-dezembro-2019-789545-norma-pl.html"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-109",
+    "date_label": "2019",
+    "date_sort": "2019-01-01",
+    "year": 2019,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Contexto",
+    "event_subtype": "NACIONAL",
+    "title": "Início do Governo Bolsonaro",
+    "description": "Inicia-se um período de desmonte estrutural e invisibilização das políticas de economia solidária.",
+    "source": [
+      {
+        "label": "Governo Jair Bolsonaro – Wikipédia, a enciclopédia livre",
+        "url": null
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-110",
+    "date_label": "2019",
+    "date_sort": "2019-01-01",
+    "year": 2019,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "XVI ENEDS",
+    "description": "O XVI Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Amazônia: espaço de luta, tecnologia e inovação”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://anais.eneds.org.br/index.php/eneds/issue/archive"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-111",
+    "date_label": "2020",
+    "date_sort": "2020-01-01",
+    "year": 2020,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Criação da UAES/Unifesp",
+    "description": "A Universidade Aberta de Economia Solidária (UAES) é um programa de extensão da Universidade Federal de São Paulo (Unifesp), que tem como objetivo a formação em Economia Solidária, juntamente com movimentos sociais, coletivos, empreendimentos de trabalhadores/as e organizações da sociedade civil.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://uaes.unifesp.br/sobre"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-112",
+    "date_label": "2020",
+    "date_sort": "2020-01-01",
+    "year": 2020,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Contexto",
+    "event_subtype": "PANDEMIA",
+    "title": "Pandemia de covid-19",
+    "description": "Em 11 de março de 2020, a covid-19 foi caracterizada pela Organização Mundial da Saúde (OMS) como uma pandemia, devido à ampla distribuição geográfica da doença no mundo.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.paho.org/pt/historico-da-emergencia-internacional-covid-19#:~:text=Em%2011%20de%20mar%C3%A7o%20de"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-113",
+    "date_label": "2020",
+    "date_sort": "2020-01-01",
+    "year": 2020,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Publicação na revista Otra Economía",
+    "description": "Publicação de artigo de análise sobre as ITCPs na pandemia, intitulado “La Economía Solidaria de Brasil ante el contexto de crisis covid-19: trayectoria, crisis y resistencias en los territórios”, por Wagner de Souza Leite Molina et al.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.revistaotraeconomia.org/index.php/otraeconomia/article/view/14914"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-114",
+    "date_label": "Setembro de 2021",
+    "date_sort": "2021-09-01",
+    "year": 2021,
+    "date_precision": "month",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ASSOCIAÇÃO / FUNDAÇÃO",
+    "title": "III Congresso de Pesquisadores de Economia Solidária",
+    "description": "Realizado pela Associação Brasileira de Pesquisadores da Economia Solidária (ABPES), de forma online, com o tema “A economia solidária diante da grande crise pandêmica”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://abpes.org/conpes/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-115",
+    "date_label": "Dezembro de  2021",
+    "date_sort": "2021-12-01",
+    "year": 2021,
+    "date_precision": "month",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Publicação da Revista das ITCPs",
+    "description": "A Revista das ITCPs foi criada para publicar artigos acadêmicos e não acadêmicos, de autores/as brasileiros/as e estrangeiros/as, relativos aos temas que envolvem a incubação tecnológica de empreendimentos econômicos solidários, como economia solidária, tecnologias sociais e metodologias de incubação.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://periodicos.ufpel.edu.br/index.php/ITCP/issue/view/989"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-116",
+    "date_label": "2022",
+    "date_sort": "2022-01-01",
+    "year": 2022,
+    "date_precision": "year",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "XVII ENEDS",
+    "description": "O XVII Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) teve como tema “Popular e solidária: a engenharia necessária para reconstruir o Brasil”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://nides.ufrj.br/index.php/o-eneds"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-117",
+    "date_label": "Setembro de 2022",
+    "date_sort": "2022-09-01",
+    "year": 2022,
+    "date_precision": "month",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "VI Congresso da Rede de ITCPs",
+    "description": "Realizado na Universidade Federal da Bahia (UFBA), teve como tema “A incubação em economia solidária ressignificando a relação entre ensino, extensão e pesquisa: práticas, perspectivas e os desafios do atual cenário político”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.even3.com.br/vicongressodaredeitcps-235435/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-118",
+    "date_label": "Outubro de 2022",
+    "date_sort": "2022-10-01",
+    "year": 2022,
+    "date_precision": "month",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Contexto",
+    "event_subtype": "NACIONAL",
+    "title": "Nova eleição do Governo Lula (PT)",
+    "description": "Inicia-se um período de reconstrução e reinvenção das políticas públicas, incluindo as de economia solidária.",
+    "source": [],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-119",
+    "date_label": "Novembro de 2022",
+    "date_sort": "2022-11-01",
+    "year": 2022,
+    "date_precision": "month",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "PROCOAS/AUGM",
+    "title": "XVII Seminário do PROCOAS/AUGM",
+    "description": "Realizado na UFSCar, o XVII Seminário do Comitê Processos Cooperativos e Associativos da Associação de Universidades do Grupo de Montevidéu (PROCOAS/AUGM) teve como tema “Amanhã vai ser outro dia: as múltiplas crises do presente e o papel das iniciativas associativas autogestionárias na reorganização da sociedade”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.numiecosol.ufscar.br/pt-br/pesquisa/xvii-seminario-internacional-procoas/convocatoria"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-120",
+    "date_label": "Dezembro de  2022",
+    "date_sort": "2022-12-01",
+    "year": 2022,
+    "date_precision": "month",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Publicação do segundo volume da Revista das ITCPs",
+    "description": "Dossiê intitulado “Economia solidária, agroecologia e soberania alimentar”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://periodicos.ufpel.edu.br/index.php/ITCP/issue/view/1279"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-121",
+    "date_label": "Dezembro de 2022",
+    "date_sort": "2022-12-01",
+    "year": 2022,
+    "date_precision": "month",
+    "cycle_id": "ciclo-4",
+    "cycle_title": "Desmonte das políticas públicas e resistência",
+    "cycle_period": "2016–2022",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "PNES",
+    "title": "VI Plenária Nacional de Economia Solidária",
+    "description": "A VI PNES contou com mais de 200 militantes da Economia Solidária entre empreendimentos econômicos solidários, entidades de apoio e fomento e gestores públicos, incluindo também representantes das redes das universidades.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fbes.org.br/2022/12/07/vi-plenaria-nacional-de-economia-solidaria-acontece-em-brasilia-de-06-a-09-de-dezembro/"
+      },
+      {
+        "label": "Fonte 2",
+        "url": "https://fld.com.br/todas/2022/vi-plenaria-nacional-de-economia-solidaria/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-122",
+    "date_label": "2023",
+    "date_sort": "2023-01-01",
+    "year": 2023,
+    "date_precision": "year",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de universidade",
+    "event_subtype": "IF ECOSOL",
+    "title": "Criação da Rede IF EcoSol",
+    "description": "A criação da Rede de Economia Solidária nos Institutos Federais (IF EcoSol) teve o objetivo de articular iniciativas de apoio à temática desenvolvidas nos institutos, envolvendo professores, estudantes e funcionários.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.researchgate.net/publication/391118106_REDE_IF_ECOSOL_TRABALHO_EM_REDE_PARA_O_FORTALECIMENTO_DA_ECONOMIA_SOLIDARIA_NA_REDE_FEDERAL_DE_EPCT"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-123",
+    "date_label": "Janeiro de 2023",
+    "date_sort": "2023-01-01",
+    "year": 2023,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Contexto",
+    "event_subtype": "NACIONAL",
+    "title": "Início do Governo Lula III",
+    "description": "Abre-se um novo ciclo de reconstrução e reinvenção do país, no qual será importante a retomada do investimento nas universidades, na ciência e na extensão universitária e, mais especificamente, das políticas de apoio às iniciativas universitárias no campo das economias emancipatórias e solidárias.",
+    "source": [],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-124",
+    "date_label": "Março de 2023",
+    "date_sort": "2023-03-01",
+    "year": 2023,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "ASSOCIAÇÃO / FUNDAÇÃO",
+    "title": "Seminário “O governo Lula e o potencial da economia solidária”",
+    "description": "Iniciativa do Núcleo de Acompanhamento de Políticas Públicas de Economia Solidária da Fundação Perseu Abramo (NAPP/FPA), junto com universidades e seus professores/pesquisadores atuantes no campo da economia solidária.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://fpabramo.org.br/2023/03/21/de-21-a-24-de-marco-napp-de-economia-solidaria-realiza-seminario-tematico/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-125",
+    "date_label": "Abril de 2023",
+    "date_sort": "2023-04-01",
+    "year": 2023,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "REDES",
+    "title": "Escola Internacional de Autogestão na ENFF/MST",
+    "description": "A primeira Escola Internacional de Autogestão na Escola Nacional Florestan Fernandes (ENFF) do MST contou com 120 participantes de países latino-americanos, articulados a partir da rede dos Encontros Internacionais da Economia dos Trabalhadores/as (EIETT) e teve ainda a participação de ITCPs e núcleos universitários.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://eventos.marilia.unesp.br/escola_de_autogestao/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-126",
+    "date_label": "Abril de 2023",
+    "date_sort": "2023-04-01",
+    "year": 2023,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de movimento social",
+    "event_subtype": "BANCOS COMUNITÁRIOS",
+    "title": "Evento de 25 anos do Banco Palmas",
+    "description": "O evento realizado em Fortaleza/CE para celebração dos 25 anos do Banco Palmas, marco de referência do movimento de economia solidária no Brasil, teve a participação da Rede ITCPs, que organizou, durante o evento, um encontro das incubadoras para criação de redes regionais.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://bancopalmas.com/25anos"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-127",
+    "date_label": "Setembro de 2023",
+    "date_sort": "2023-09-01",
+    "year": 2023,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de universidade",
+    "event_subtype": "PROCOAS/AUGM",
+    "title": "XVIII Seminário do PROCOAS/AUGM",
+    "description": "Realizado na Faculdade de Ciências Económicas da Universidade Nacional do Litoral, em Santa Fé/Argentina.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.fce.unl.edu.ar/extension/procoas-2023/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-128",
+    "date_label": "2024",
+    "date_sort": "2024-01-01",
+    "year": 2024,
+    "date_precision": "year",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "CONAES",
+    "title": "Lançamento e convocatória da 4ª CONAES",
+    "description": "Para a preparação da 4ª Conferência Nacional de Economia Solidária (CONAES), foram divulgados materiais e diretrizes para a organização das conferências locais de economia popular e solidária.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/economia-solidaria/conaes"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-129",
+    "date_label": "2024",
+    "date_sort": "2024-01-01",
+    "year": 2024,
+    "date_precision": "year",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Lei da Agricultura Urbana e Periurbana",
+    "description": "Sancionada a Lei nº 14.935, de 26 de julho de 2024, que institui a Política Nacional de Agricultura Urbana e Periurbana.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14935.htm"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-130",
+    "date_label": "Fevereiro de 2024",
+    "date_sort": "2024-02-01",
+    "year": 2024,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de universidade",
+    "event_subtype": "PROCOAS/AUGM",
+    "title": "Escola de Verão do PROCOAS/AUGM",
+    "description": "A Escola de Verão do PROCOAS/AUGM teve como tema “Autogestão do Trabalho e da Vida” e foi organizada por uma equipe docente, das universidades UFABC, UFRJ, Unicamp, Unifesp e Udelar/Uruguai, e realizada na Escola Nacional Florestan Fernandes (ENFF) do MST.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://grupomontevideo.org/ndca/caprocesoscooperativos/?p=649"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-131",
+    "date_label": "Agosto de 2024",
+    "date_sort": "2024-08-01",
+    "year": 2024,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "Encontro da Rede de ITCPs",
+    "description": "Realizado no formato presencial na Universidade de São Paulo e organizado pela ITCP-USP.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.instagram.com/redeitcps/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-132",
+    "date_label": "Agosto de 2024",
+    "date_sort": "2024-08-01",
+    "year": 2024,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ASSOCIAÇÃO / FUNDAÇÃO",
+    "title": "IV Congresso de Pesquisadores de Economia Solidária",
+    "description": "Realizado na Universidade de São Paulo, com o tema “A economia solidária na construção do socialismo democrático e na transição ecológica”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://abpes.org/ivconpes/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-133",
+    "date_label": "Novembro de 2024",
+    "date_sort": "2024-11-01",
+    "year": 2024,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de universidade",
+    "event_subtype": "ITCPs e NÚCLEOS UNIVERSITÁRIOS",
+    "title": "XIX ENEDS",
+    "description": "O XIX Encontro Nacional de Engenharia e Desenvolvimento Social (ENEDS) foi realizado na Universidade Federal da Bahia (UFBA), com o tema “Futuros Reinventados: Construindo o Amanhã com a Linha da Ancestralidade”.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://eneds.org.br/"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-134",
+    "date_label": "Novembro de 2024",
+    "date_sort": "2024-11-01",
+    "year": 2024,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação de universidade",
+    "event_subtype": "PROCOAS/AUGM",
+    "title": "XIX Seminário do PROCOAS/AUGM",
+    "description": "Realizado na Universidade Nacional de Mar del Plata (UNMdP), Argentina.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://grupomontevideo.org/ndca/caprocesoscooperativos/?p=658"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-135",
+    "date_label": "Dezembro de 2024",
+    "date_sort": "2024-12-01",
+    "year": 2024,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação relativa à legislação",
+    "event_subtype": "LEI",
+    "title": "Lei Paul Singer da Economia Solidária",
+    "description": "Sancionada a Lei nº 15.068, de 23 de dezembro de 2024, que dispõe sobre os empreendimentos de economia solidária e a Política Nacional de Economia Solidária; cria o Sistema Nacional de Economia Solidária (Sinaes); e altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil). A lei é nomeada em homenagem ao professor Paul Singer.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2024/12/presidente-lula-sanciona-lei-paul-singer-que-cria-politica-nacional-de-economia-solidaria"
+      }
+    ],
+    "highlight": true,
+    "image": null,
+    "case_study_url": null
+  },
+  {
+    "id": "evento-136",
+    "date_label": "Agosto de 2025",
+    "date_sort": "2025-08-01",
+    "year": 2025,
+    "date_precision": "month",
+    "cycle_id": "ciclo-5",
+    "cycle_title": "Reconstrução e reinvenção",
+    "cycle_period": "2023–atual",
+    "event_type": "Ação relativa a políticas públicas federais",
+    "event_subtype": "CONAES",
+    "title": "4ª Coferência Nacional de Economia Solidária",
+    "description": "A 4ª Conferência Nacional de Economia Popular e Solidária (CONAES) será realizada de 14 a 17 de agosto de 2025, em Brasília, com o tema “Economia Popular e Solidária como Política Pública: construindo territórios democráticos por meio do trabalho associativo e da cooperação”, com o objetivo de elaborar o 2º Plano Nacional de Economia Solidária.",
+    "source": [
+      {
+        "label": "Fonte 1",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2025/janeiro/4a-conferencia-nacional-de-economia-popular-e-solidaria-acontecera-de-14-a-17-de-agosto-de-2025-em-brasilia"
+      }
+    ],
+    "highlight": false,
+    "image": null,
+    "case_study_url": null
+  }
+]

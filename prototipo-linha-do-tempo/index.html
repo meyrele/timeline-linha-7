@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Linha do tempo interativa sobre universidades e Economia Solidária no Brasil."
+    />
+    <title>Linha do tempo | SoU_Ciência</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#timeline-stage">Pular para a linha do tempo</a>
+
+    <main class="app-shell">
+      <header class="visual-header" aria-label="Resumo">
+        <p class="eyebrow">SoU_Ciência</p>
+        <div class="header-grid">
+          <div>
+            <h1>Linha do tempo</h1>
+            <p class="subtitle">
+              Uma trajetória das iniciativas, políticas, redes e ações que conectam universidades
+              e Economia Solidária no Brasil.
+            </p>
+            <p class="microcopy">
+              Use os filtros para explorar ciclos e tipos de evento. Clique nos pontos da linha
+              para ler os detalhes.
+            </p>
+          </div>
+          <div class="summary-card" aria-label="Resumo dos dados">
+            <span class="summary-number" data-event-count>0</span>
+            <span class="summary-label">eventos na base</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="controls-region" aria-label="Filtros da linha do tempo">
+        <div class="search-wrap">
+          <label class="sr-only" for="timeline-search">Buscar eventos</label>
+          <input
+            id="timeline-search"
+            type="search"
+            placeholder="Buscar por evento, instituição, política ou rede"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="legend" data-legend aria-label="Legenda da linha do tempo"></div>
+
+        <button class="mobile-filter-toggle" type="button" aria-expanded="false" aria-controls="filters-panel">
+          Filtrar eventos
+        </button>
+
+        <div class="filters-panel" id="filters-panel">
+          <strong class="filter-label">Filtrar:</strong>
+          <fieldset class="filter-group cycle-filter-group" data-cycle-filters>
+            <legend>Ciclo</legend>
+          </fieldset>
+          <fieldset class="filter-group type-filter-group" data-type-filters>
+            <legend>Tipo de evento</legend>
+          </fieldset>
+          <button class="clear-filters" type="button" data-clear-filters>Limpar filtros</button>
+        </div>
+      </section>
+
+      <section class="desktop-experience" aria-label="Visualização principal">
+        <div class="timeline-layout">
+          <div class="timeline-workspace">
+            <div class="zoom-controls" aria-label="Controles de zoom">
+              <button type="button" data-zoom-in aria-label="Aproximar">+</button>
+              <button type="button" data-zoom-out aria-label="Afastar">-</button>
+              <button type="button" data-zoom-reset>Ver tudo</button>
+            </div>
+            <div id="timeline-stage" class="timeline-stage" tabindex="-1"></div>
+            <div class="minimap" data-minimap aria-label="Mini mapa da linha do tempo"></div>
+          </div>
+          <aside class="event-panel" data-event-panel aria-label="Detalhes do evento" aria-hidden="true"></aside>
+        </div>
+      </section>
+
+      <section class="mobile-experience" aria-label="Lista de eventos por ciclo">
+        <nav class="cycle-nav" data-mobile-cycle-nav aria-label="Navegação por ciclos"></nav>
+        <div class="mobile-list" data-mobile-list></div>
+      </section>
+    </main>
+
+    <div class="tooltip" data-tooltip role="tooltip" hidden></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
